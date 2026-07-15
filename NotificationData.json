@@ -1,0 +1,17 @@
+{
+  "notificationLevel": 2,
+  "subject": 1,
+  "timestamp": 1752566400000,
+  "trackData": {
+    "environment": 1,
+    "identity": 2,
+    "trackNumber": 1001
+  },
+  "detail": "Target entered restricted area.",
+  "role": [
+    1,
+    2,
+    5
+  ],
+  "senderService": "TrackMonitoringService"
+}
