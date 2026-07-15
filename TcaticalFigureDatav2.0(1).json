@@ -1,0 +1,30 @@
+{
+	"tacticalTrackNumber": 2,
+	"primitiveFigureNumber": 20,
+	"linkTrackNumber": 3,
+	"originatorLinkTrackNumber": 9,
+	"figureName": "figure1",
+	"privateCode": "9",
+	"isSlaved": 0,
+	"masterTrackNumber": {},
+	"figureColor": 2,
+	"shapeType": 1,
+	"pointType": 0,
+	"pointAmplificationType": 1,
+	"environment": 10,
+	"linkStatus": 2,
+	"mocId": 4,
+	"lastUpdateTime": null,
+	"deleteIndicator": 0,
+	"pointDataList": [
+		{
+			"pointId": 1,
+			"pointName": "Point1",
+			"latitude": 23.9834,
+			"longitude": 107.2376,
+			"altitudeLower": 2.56,
+			"altitudeUpper": 15.32
+		}
+	],
+	"radius": 90
+}
