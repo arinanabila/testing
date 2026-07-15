@@ -1,30 +1,56 @@
 {
-	"tacticalTrackNumber": 2,
-	"primitiveFigureNumber": 20,
-	"linkTrackNumber": 3,
-	"originatorLinkTrackNumber": 9,
-	"figureName": "figure1",
-	"privateCode": "9",
-	"isSlaved": 0,
-	"masterTrackNumber": {},
-	"figureColor": 2,
-	"shapeType": 1,
-	"pointType": 0,
-	"pointAmplificationType": 1,
-	"environment": 10,
-	"linkStatus": 2,
-	"mocId": 4,
-	"lastUpdateTime": "",
-	"deleteIndicator": 0,
-	"pointDataList": [
-		{
-			"pointId": 1,
-			"pointName": "Point1",
-			"latitude": 23.9834,
-			"longitude": 107.2376,
-			"altitudeLower": 2.56,
-			"altitudeUpper": 15.32
-		}
-	],
-	"radius": 90
+  "tacticalTrackNumber": 1001,
+  "primitiveFigureNumber": 2001,
+  "linkTrackNumber": 3001,
+  "originatorLinkTrackNumber": 4001,
+  "figureName": "Patrol Area Alpha",
+  "privateCode": "PAA-01",
+  "isSlaved": true,
+  "masterTrackNumber": {
+    "tacticalTrackNumber": 5001,
+    "latitude": 6210000,
+    "longitude": 106845600,
+    "altitudeDepth": 1500,
+    "speed": 25,
+    "courseOverGround": 90,
+    "offBearing": 15,
+    "offRange": 8,
+    "isTrueNorth": true
+  },
+  "figureColor": 3,
+  "shapeType": 1,
+  "pointType": 2,
+  "pointAmplificationType": 1,
+  "environment": 1,
+  "linkStatus": 1,
+  "mocId": 10,
+  "lastUpdateTime": 1781472000000,
+  "deleteIndicator": false,
+  "pointDataList": [
+    {
+      "pointId": 1,
+      "pointName": "P1",
+      "latitude": -6.2088,
+      "longitude": 106.8456,
+      "altitudeLower": 0.0,
+      "altitudeUpper": 1000.0
+    },
+    {
+      "pointId": 2,
+      "pointName": "P2",
+      "latitude": -6.2100,
+      "longitude": 106.8500,
+      "altitudeLower": 0.0,
+      "altitudeUpper": 1000.0
+    },
+    {
+      "pointId": 3,
+      "pointName": "P3",
+      "latitude": -6.2050,
+      "longitude": 106.8520,
+      "altitudeLower": 0.0,
+      "altitudeUpper": 1000.0
+    }
+  ],
+  "radius": 500.0
 }
